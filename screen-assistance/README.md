@@ -1,0 +1,2 @@
+# Screen assistance — proposed
+Use browser getDisplayMedia after explicit user action and consent. Let the user choose a window or tab, show sharing status and provide a stop button. Handle permission denial and track termination. Send frames only through an authorized, verified vision integration. Avoid collecting passwords, financial data or unrelated windows. Do not claim the AI sees the screen unless visual input is actually connected. Camera input may be useful for helping with a second device.
