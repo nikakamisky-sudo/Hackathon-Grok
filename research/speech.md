@@ -1,0 +1,5 @@
+# Speech model research reference
+Marc Kroll, Talking on Top 1.6 (17 December 2026): https://doyouknowmarc.com/blog/talking-on-top/
+Source HTML: https://github.com/doyouknowmarc/doyouknowmarc.com/blob/main/blog/talking-on-top/index.html
+
+Relevant principles: benchmark the complete audio pipeline rather than relying on model cards; evaluate German/English switching; count empty transcripts as failures; measure latency, memory and word error rate; preserve original and corrected transcripts where users explicitly opt in; test echo and simultaneous speech. The article reports Mac-specific results, which do not establish Chrome performance. Parakeet TDT v3 is a candidate for mixed-language live recognition, Cohere Transcribe for optional refinement, subject to runtime availability and independent tests. Use browser echo cancellation where available and test real speakers, headphones and interruptions. Do not retain private calls by default. Browser SpeechRecognition is not guaranteed offline.
