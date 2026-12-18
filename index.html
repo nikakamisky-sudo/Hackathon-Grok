@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EinfachHilfe – Gemeinsam lösen wir das</title>
+  <style>
+    :root{font-family:Arial,Helvetica,sans-serif;color:#173b3b;background:#f4f7f3;font-size:18px}*{box-sizing:border-box}body{margin:0}button,input,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:16px;padding:17px 22px;font-weight:700;min-height:56px}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:4px solid #e7a734;outline-offset:3px}.primary{background:#146b61;color:white}.secondary{background:white;color:#174e48;border:2px solid #b5c9c2}.danger{background:#fff0eb;color:#9a382b}.shell{max-width:1180px;margin:auto;padding:28px 24px 80px}header{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:62px}.brand{font-size:1.55rem;font-weight:800;letter-spacing:-.04em}.brand span{color:#d48047}.small{font-size:.84rem;color:#536d68}.pill{border:1px solid #c9d9cf;border-radius:50px;padding:10px 15px;background:white}main{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:60px}h1{font-size:clamp(2.4rem,5.5vw,4.7rem);line-height:1.07;letter-spacing:-.05em;margin:0 0 25px}h2{font-size:1.7rem;margin:0 0 12px}.lead{font-size:1.2rem;line-height:1.55;max-width:590px;color:#49635f}.actions{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0}.note{line-height:1.5;color:#59706c}.card{background:white;border:1px solid #dfe9df;box-shadow:0 18px 55px #183e3920;border-radius:28px;padding:28px}.preview{min-height:320px;background:#dcece3;border-radius:20px;display:grid;place-items:center;overflow:hidden;text-align:center;padding:25px}.preview video{width:100%;height:100%;max-height:360px;object-fit:cover;border-radius:14px}.face{font-size:5rem}.step{display:flex;align-items:flex-start;gap:17px;margin:20px 0}.number{background:#e2f2eb;color:#146b61;border-radius:50%;width:40px;height:40px;flex:none;display:grid;place-items:center;font-weight:800}.step strong{display:block}.step p{margin:5px 0;color:#586e69;line-height:1.4}.panel{margin-top:42px}.hidden{display:none!important}.field{display:block;margin:20px 0 8px;font-weight:700}textarea,input{width:100%;border:2px solid #b9d1c8;border-radius:14px;padding:15px;background:#fff;color:#173b3b}textarea{min-height:110px;resize:vertical}.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.tip{background:#fff9e9;border-left:5px solid #dea348;padding:18px;border-radius:12px;line-height:1.5}.status{background:#eaf4ef;border-radius:14px;padding:16px;line-height:1.5}.call-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}ol{line-height:1.6;padding-left:28px}li{margin:10px 0}footer{margin-top:75px;border-top:1px solid #cbd9d0;padding-top:24px;color:#536d68;font-size:.85rem;line-height:1.5}@media(max-width:850px){header{margin-bottom:38px}main{grid-template-columns:1fr;gap:35px}.shell{padding:20px 16px 55px}.grid{grid-template-columns:1fr}.preview{min-height:230px}h1{font-size:2.7rem}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header><div class="brand">Einfach<span>Hilfe</span></div><div class="pill small">Persönliche Hilfe, Schritt für Schritt</div></header>
+    <main id="intro">
+      <section><h1>Zeigen Sie uns, wo es hakt.</h1><p class="lead">Ob Handy, Internet oder eine App: Beschreiben Sie Ihr Problem und zeigen Sie es bei Bedarf mit der Kamera. Sie erhalten eine verständliche Anleitung, die Sie in Ihrem Tempo durchgehen können.</p><div class="actions"><button class="primary" id="begin">Hilfe starten →</button><button class="secondary" id="how">So funktioniert es</button></div><p class="note">Die Kamera wird erst nach Ihrer Zustimmung eingeschaltet. Sie können sie jederzeit wieder ausschalten.</p></section>
+      <aside class="card"><div class="preview"><div><div class="face" aria-hidden="true">☀</div><h2>Hallo, ich bin für Sie da.</h2><p>Wir lösen das gemeinsam, einen Schritt nach dem anderen.</p></div></div><div class="step"><div class="number">1</div><div><strong>Problem erklären</strong><p>Sagen oder schreiben Sie, wobei Sie Hilfe brauchen.</p></div></div><div class="step"><div class="number">2</div><div><strong>Bei Bedarf zeigen</strong><p>Sie entscheiden, ob die Kamera eingeschaltet wird.</p></div></div><div class="step"><div class="number">3</div><div><strong>Lösung mitnehmen</strong><p>Am Ende stehen die Schritte noch einmal als Text bereit.</p></div></div></aside>
+    </main>
+    <section class="card panel hidden" id="session" aria-live="polite">
+      <h2>Wobei brauchen Sie Hilfe?</h2><p class="note">Schreiben Sie kurz, was passiert. Zum Beispiel: „Mein Handy verbindet sich nicht mit dem WLAN.“</p>
+      <label class="field" for="issue">Mein Problem</label><textarea id="issue" placeholder="Beschreiben Sie das Problem in Ihren Worten …"></textarea>
+      <div class="call-actions"><button class="secondary" id="camera">Kamera einschalten</button><button class="secondary" id="voice">Problem sprechen</button><button class="primary" id="recommend">Schritte anzeigen</button></div>
+      <div class="grid" style="margin-top:20px"><div class="preview" id="cameraBox"><div><div class="face" aria-hidden="true">◉</div><p>Ihre Kamera ist ausgeschaltet.</p></div></div><div><div class="tip"><strong>Wichtig:</strong> Geben Sie keine Passwörter oder Bankdaten weiter. Für medizinische Notfälle oder akute Gefahr wenden Sie sich bitte an den örtlichen Notruf.</div><p class="small">Diese Vorschau läuft lokal in Ihrem Browser. Ein KI-Videogespräch wird erst mit einem bereitgestellten Mazed-Agenten verbunden.</p><div id="status" class="status" role="status">Bereit. Beschreiben Sie Ihr Problem oder schalten Sie die Kamera ein.</div></div></div>
+      <div id="result" class="hidden"><h2 style="margin-top:35px">Ihre nächsten Schritte</h2><p class="note" id="resultIntro"></p><ol id="steps"></ol><div class="call-actions"><button class="secondary" id="print">Anleitung ausdrucken</button><button class="secondary" id="again">Neues Problem</button></div><p class="small">Diese Beispielanleitung ersetzt keine persönliche Prüfung. Wenn ein Schritt nicht passt, brechen Sie ihn ab und holen Sie Unterstützung.</p></div>
+    </section>
+    <footer>Prototyp für leicht verständliche Technikhilfe. Die Kameraaufnahme wird hier weder gespeichert noch an einen Dienst gesendet. Ein echter Videoagent benötigt die Mazed-Bereitstellung und eine bestätigte Integration.</footer>
+  </div>
+  <script>
+    const $ = id => document.getElementById(id);
+    let stream = null;
+    const setStatus = message => $('status').textContent = message;
+    const showSession = () => {$('intro').classList.add('hidden');$('session').classList.remove('hidden');$('issue').focus();};
+    $('begin').onclick = showSession;
+    $('how').onclick = () => document.querySelector('.step').scrollIntoView({behavior:'smooth',block:'center'});
+    $('camera').onclick = async () => {
+      if(stream){stream.getTracks().forEach(track=>track.stop());stream=null;$('cameraBox').innerHTML='<div><div class="face" aria-hidden="true">◉</div><p>Ihre Kamera ist ausgeschaltet.</p></div>';$('camera').textContent='Kamera einschalten';setStatus('Kamera ausgeschaltet.');return;}
+      if(!navigator.mediaDevices?.getUserMedia){setStatus('Die Kamera ist hier nicht verfügbar. Öffnen Sie die Seite über HTTPS oder localhost.');return;}
+      try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment'},audio:false});const video=document.createElement('video');video.autoplay=true;video.playsInline=true;video.muted=true;video.srcObject=stream;$('cameraBox').replaceChildren(video);$('camera').textContent='Kamera ausschalten';setStatus('Kamera an. Nur Sie sehen dieses Bild in der Vorschau.');}catch{setStatus('Kamerazugriff nicht möglich. Prüfen Sie die Freigabe im Browser.');}
+    };
+    $('voice').onclick = () => {
+      const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
+      if(!Recognition){setStatus('Spracheingabe ist in diesem Browser nicht verfügbar. Bitte schreiben Sie Ihr Problem.');return;}
+      const recognition=new Recognition();recognition.lang='de-DE';recognition.interimResults=false;recognition.onresult=e=>{$('issue').value=($('issue').value+' '+e.results[0][0].transcript).trim();setStatus('Ihre Beschreibung wurde eingefügt. Bitte prüfen Sie den Text.');};recognition.onerror=()=>setStatus('Spracheingabe fehlgeschlagen. Bitte schreiben Sie Ihr Problem.');recognition.start();setStatus('Ich höre zu. Beschreiben Sie jetzt Ihr Problem.');
+    };
+    $('recommend').onclick = () => {
+      const input=$('issue').value.trim();if(!input){setStatus('Bitte beschreiben Sie zuerst Ihr Problem.');$('issue').focus();return;}
+      const text=input.toLowerCase();let steps;
+      if(/wlan|wi-?fi|internet|router/.test(text))steps=['Prüfen Sie, ob der Router eingeschaltet ist und die Kontrollleuchten leuchten.','Öffnen Sie auf Ihrem Gerät die Einstellungen und wählen Sie „WLAN“ oder „Wi-Fi“.','Prüfen Sie, ob Ihr Netzwerk angezeigt wird und ob „Verbunden“ daneben steht.','Wenn die Verbindung fehlt: Schalten Sie WLAN einmal aus und wieder ein. Warten Sie etwa 30 Sekunden.','Besteht das Problem weiter, notieren Sie die Anzeige und fragen Sie eine vertraute Person oder Ihren Internetanbieter.'];
+      else if(/akku|laden|strom|batterie/.test(text))steps=['Prüfen Sie, ob das Ladekabel fest im Gerät und in der Steckdose sitzt.','Testen Sie, falls vorhanden, eine andere Steckdose oder ein anderes passendes Kabel.','Warten Sie 10 Minuten und prüfen Sie, ob ein Ladesymbol erscheint.','Wird das Gerät sehr heiß, riecht ungewöhnlich oder ist der Akku beschädigt, trennen Sie es vom Strom und holen Sie fachliche Hilfe.'];
+      else if(/app|anmeldung|login|passwort/.test(text))steps=['Öffnen Sie die betroffene App erneut und lesen Sie die genaue Fehlermeldung.','Prüfen Sie in den Einstellungen, ob eine Internetverbindung besteht.','Falls ein Update angeboten wird, installieren Sie es über den offiziellen App Store.','Bei einem Anmeldeproblem nutzen Sie nur die offizielle „Passwort vergessen“-Funktion. Teilen Sie Ihr Passwort niemandem mit.'];
+      else steps=['Beschreiben Sie, was genau nicht funktioniert und seit wann das Problem auftritt.','Prüfen Sie, ob eine Fehlermeldung angezeigt wird. Schreiben Sie deren Wortlaut auf.','Versuchen Sie nur einen einfachen, ungefährlichen Schritt, zum Beispiel die betroffene App neu zu öffnen.','Wenn das Problem bleibt, zeigen Sie die Meldung einer vertrauten Person oder dem offiziellen Kundendienst.'];
+      $('resultIntro').textContent='Für „'+input+'“ können Sie diese ersten Prüfungen versuchen:';$('steps').replaceChildren(...steps.map(step=>{const li=document.createElement('li');li.textContent=step;return li;}));$('result').classList.remove('hidden');$('result').scrollIntoView({behavior:'smooth'});setStatus('Eine Beispielanleitung ist bereit.');
+    };
+    $('print').onclick=()=>window.print();$('again').onclick=()=>{$('issue').value='';$('result').classList.add('hidden');$('issue').focus();};
+    window.addEventListener('pagehide',()=>stream?.getTracks().forEach(track=>track.stop()));
+  </script>
+</body>
+</html>
